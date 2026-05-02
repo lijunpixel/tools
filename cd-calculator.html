@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CD Calculator | YieldWise Tools</title>
+    <meta name="description" content="Calculate certificate of deposit maturity value and interest earned from deposit amount, APY, term, and compounding frequency.">
+    <link rel="canonical" href="https://example.com/cd-calculator.html">
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">Y</span><span>YieldWise Tools</span></a><nav class="top-nav"><a href="index.html">Savings</a><a href="apy-calculator.html">APY</a><a href="loan-payoff-calculator.html">Loans</a><a href="debt-payoff-calculator.html">Debt</a></nav></header>
+    <main>
+      <section class="hero"><div><p class="eyebrow">Deposit calculator</p><h1>CD Calculator</h1><p class="lede">Estimate maturity value and total interest for a certificate of deposit before locking in a rate.</p></div></section>
+      <div class="ad-slot"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0000000000000000" data-ad-slot="5555555555" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+      <form class="mini-tool" data-mini-calculator="cd">
+        <h2>Calculate CD maturity value</h2>
+        <label>Deposit amount<input name="initial" type="number" value="10000" min="0" step="100"></label>
+        <label>APY<input name="rate" type="number" value="4.75" min="0" step="0.01"></label>
+        <label>Term in years<input name="years" type="number" value="1" min="0.1" step="0.1"></label>
+        <label>Compounding frequency<select name="frequency"><option value="365">Daily</option><option value="12" selected>Monthly</option><option value="4">Quarterly</option><option value="1">Annually</option></select></label>
+        <div class="mini-results"><div><span data-label-a></span><strong data-value-a></strong></div><div><span data-label-b></span><strong data-value-b></strong></div></div>
+      </form>
+      <section class="content-grid"><article><h2>Before opening a CD</h2><p>Compare maturity value, early withdrawal penalties, renewal terms, and whether you need access to cash before the term ends.</p></article><article><h2>APY assumptions</h2><p>This calculator assumes the APY remains fixed for the selected term and does not include taxes or withdrawal penalties.</p></article></section>
+    </main>
+    <footer class="site-footer"><p>Educational estimates only. Not financial advice.</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

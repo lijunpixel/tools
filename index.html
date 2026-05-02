@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>High Yield Savings Calculator | YieldWise Tools</title>
+    <meta name="description" content="Calculate high-yield savings growth, APY earnings, compound interest, loan payoff savings, CD returns, inflation impact, and more with free finance calculators.">
+    <link rel="canonical" href="https://example.com/">
+    <meta property="og:title" content="High Yield Savings Calculator">
+    <meta property="og:description" content="Estimate future savings balances, total interest, and year-by-year growth with a free high-yield savings calculator.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/">
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+  </head>
+  <body data-page="high-yield-savings">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="YieldWise Tools home">
+        <span class="brand-mark">Y</span>
+        <span>YieldWise Tools</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="index.html">Savings</a>
+        <a href="apy-calculator.html">APY</a>
+        <a href="loan-payoff-calculator.html">Loans</a>
+        <a href="debt-payoff-calculator.html">Debt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Free personal finance calculator</p>
+          <h1>High Yield Savings Calculator</h1>
+          <p class="lede">Estimate how much your cash can grow in a high-yield savings account, including monthly deposits, APY, compounding, and year-by-year interest.</p>
+        </div>
+      </section>
+
+      <div class="ad-slot top-ad" aria-label="Advertisement">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0000000000000000" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      </div>
+
+      <section class="tool-layout">
+        <form class="calculator-panel" id="calculator" data-calculator="savings">
+          <div class="panel-heading">
+            <h2>Calculate your savings growth</h2>
+            <p>Adjust the numbers and results update instantly.</p>
+          </div>
+          <label>Initial deposit
+            <input name="initial" type="number" inputmode="decimal" min="0" step="100" value="10000">
+          </label>
+          <label>Monthly contribution
+            <input name="monthly" type="number" inputmode="decimal" min="0" step="25" value="500">
+          </label>
+          <label>APY
+            <div class="input-affix">
+              <input name="rate" type="number" inputmode="decimal" min="0" step="0.01" value="4.50">
+              <span>%</span>
+            </div>
+          </label>
+          <label>Years
+            <input name="years" type="number" inputmode="decimal" min="1" max="60" step="1" value="5">
+          </label>
+          <label>Compounding
+            <select name="frequency">
+              <option value="12" selected>Monthly</option>
+              <option value="365">Daily</option>
+              <option value="4">Quarterly</option>
+              <option value="1">Annually</option>
+            </select>
+          </label>
+        </form>
+
+        <aside class="results-panel" aria-live="polite">
+          <div class="result-primary">
+            <span>Final balance</span>
+            <strong id="finalBalance">$0</strong>
+          </div>
+          <div class="result-grid">
+            <div><span>Total interest</span><strong id="totalInterest">$0</strong></div>
+            <div><span>Total deposits</span><strong id="totalDeposits">$0</strong></div>
+            <div><span>Effective APY</span><strong id="effectiveRate">0%</strong></div>
+            <div><span>Monthly growth</span><strong id="monthlyGrowth">$0</strong></div>
+          </div>
+          <button class="copy-button" id="copySummary" type="button">Copy summary</button>
+        </aside>
+      </section>
+
+      <section class="table-section">
+        <h2>Year-by-year projection</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Year</th><th>Deposits</th><th>Interest earned</th><th>Ending balance</th></tr>
+            </thead>
+            <tbody id="projectionRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <article>
+          <h2>How this calculator works</h2>
+          <p>This tool estimates savings growth by applying your APY through the selected compounding schedule, then adding recurring monthly contributions. It is designed for high-yield savings accounts, cash management accounts, and other interest-bearing deposit accounts.</p>
+          <p>Actual bank earnings can vary because institutions may change APY, compound on a different schedule, or apply account limits. Use the result as a planning estimate rather than a guarantee.</p>
+        </article>
+        <article>
+          <h2>When to use it</h2>
+          <p>Use this calculator before moving cash into a high-yield savings account, comparing online banks, planning an emergency fund, or estimating how much interest a down payment fund could earn while you wait.</p>
+        </article>
+      </section>
+
+      <section class="related-tools">
+        <h2>Related calculators</h2>
+        <div class="tool-links">
+          <a href="savings-interest-calculator.html">Savings Interest Calculator</a>
+          <a href="apy-calculator.html">APY Calculator</a>
+          <a href="compound-interest-calculator.html">Compound Interest Calculator</a>
+          <a href="cd-calculator.html">CD Calculator</a>
+          <a href="loan-interest-calculator.html">Loan Interest Calculator</a>
+          <a href="loan-payoff-calculator.html">Loan Payoff Calculator</a>
+          <a href="debt-payoff-calculator.html">Debt Payoff Calculator</a>
+          <a href="inflation-calculator.html">Inflation Calculator</a>
+          <a href="self-employment-tax-calculator.html">Self Employment Tax Calculator</a>
+        </div>
+      </section>
+
+      <section class="faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Is APY the same as interest rate?</summary>
+          <p>No. APY includes the effect of compounding, while a stated interest rate may not. APY is usually the better number for comparing savings accounts.</p>
+        </details>
+        <details>
+          <summary>Are savings calculator results taxable?</summary>
+          <p>Interest earned on savings accounts is generally taxable in the United States. This calculator does not estimate taxes.</p>
+        </details>
+        <details>
+          <summary>Can APY change over time?</summary>
+          <p>Yes. High-yield savings APYs are variable and can change when banks update rates.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>YieldWise Tools provides educational calculators, not financial, tax, or investment advice.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
